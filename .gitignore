@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+flashcards.json
+flashcards.json.tmp
+flashcards.json.corrupt
+test-results.csv

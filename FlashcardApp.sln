@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{9E8CD9F3-9929-44AD-8B67-B7AD7997A4EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashcardApp", "src\FlashcardApp\FlashcardApp.csproj", "{99091FC4-1289-468A-9E53-39948ACB987A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{3EE76DB4-238D-48A9-A6E4-05116975240F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashcardApp.Tests", "tests\FlashcardApp.Tests\FlashcardApp.Tests.csproj", "{5A625BD4-CAC5-4DF2-B819-790B4EFAC237}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99091FC4-1289-468A-9E53-39948ACB987A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99091FC4-1289-468A-9E53-39948ACB987A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99091FC4-1289-468A-9E53-39948ACB987A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99091FC4-1289-468A-9E53-39948ACB987A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A625BD4-CAC5-4DF2-B819-790B4EFAC237}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A625BD4-CAC5-4DF2-B819-790B4EFAC237}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A625BD4-CAC5-4DF2-B819-790B4EFAC237}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A625BD4-CAC5-4DF2-B819-790B4EFAC237}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{99091FC4-1289-468A-9E53-39948ACB987A} = {9E8CD9F3-9929-44AD-8B67-B7AD7997A4EB}
+		{5A625BD4-CAC5-4DF2-B819-790B4EFAC237} = {3EE76DB4-238D-48A9-A6E4-05116975240F}
+	EndGlobalSection
+EndGlobal
